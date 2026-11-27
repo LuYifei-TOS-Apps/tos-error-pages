@@ -1,0 +1,33 @@
+{
+  "id": "error-pages",
+  "recipe": "error-pages-v1",
+  "version": "4.2.8.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-error-pages#readme",
+  "official": "https://github.com/tarampampam/error-pages",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Error Pages",
+      "auth": "Anton Novojilov and contributors",
+      "descript": "Serve custom HTML and structured error responses for reverse proxies.",
+      "important": "Uses HTTP port 19165. Your reverse proxy preserves the original HTTP status when replacing an error body.",
+      "release_note": "First TOS release with themed error responses and an HTTP health endpoint."
+    },
+    "zh-cn": {
+      "name": "Error Pages",
+      "auth": "Anton Novojilov 与贡献者",
+      "descript": "为反向代理提供自定义 HTML 错误页和结构化错误响应。",
+      "important": "使用 HTTP 端口 19165。替换错误响应正文时，由反向代理向客户端返回原始状态码。",
+      "release_note": "首次发布 TOS 版本，提供主题错误页和 HTTP 健康检查接口。"
+    },
+    "zh-hk": {
+      "name": "Error Pages",
+      "auth": "Anton Novojilov 與貢獻者",
+      "descript": "為反向代理提供自訂 HTML 錯誤頁與結構化錯誤回應。",
+      "important": "使用 HTTP 連接埠 19165。替換錯誤回應內容時，由反向代理向用戶端回傳原始狀態碼。",
+      "release_note": "首次發佈 TOS 版本，提供主題錯誤頁與 HTTP 健康檢查介面。"
+    }
+  }
+}
